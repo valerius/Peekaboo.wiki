@@ -26,7 +26,7 @@ additional flexiablity using delegation. What makes its implementation different
 assumes little, and can hide navigation & toolbars in a standard way if you prefer, or allow you to perform the necessary 
 transitions in delegate methods in your own customized fashion without the need for subclasses. Its need arose as a result 
 of other API's doing 90% of what I needed, but because it was so custom required hacking the code to suite my usecase. 
-Thus, this API is designed abstractly to allow detection/configuration of the event triggered to notify you that the 
+Thus, this API is designed abstractly to allow detection/configuration of the event triggered via UIScrollView to notify you that the 
 "viewport" should expand or contract, and nothing more. You do the rest as follows:
  
 ```objective-c
