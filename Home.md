@@ -74,7 +74,7 @@ Thus, this API is designed abstractly to allow detection/configuration of the ev
 
 ## Author
 
-James Whitfield, valerius@neilab.com
+James Whitfield, valerius (at) neilab.com
 
 ## License
 
