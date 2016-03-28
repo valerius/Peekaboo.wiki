@@ -30,8 +30,7 @@ Thus, this API is designed abstractly to allow detection/configuration of the ev
 "viewport" should expand or contract, and nothing more. You do the rest as follows:
  
 ```objective-c
-
-    #import <Peekaboo/Peekaboo.h> // when not using CocoaPods
+    #import <Peekaboo/Peekaboo.h>
     
     @interface YourViewController : UIViewController <NEIPeekabooDelegate> //delegation is optional
     @end
